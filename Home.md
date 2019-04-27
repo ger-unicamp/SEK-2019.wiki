@@ -2,4 +2,4 @@
 
 Aqui, vamos criar páginas explicativas sobre ferramentas para que todos possam desfrutar do nosso repositório no GitHub. 
 
-* Branches
+* [Branches](https://github.com/ger-unicamp/SEK-2019/wiki/Branches)
